@@ -1,1 +1,0 @@
-Giti kasutamine tekitab alguses segadust, näiteks ei teadnud alguses õigeid commande ja süntaksit ning githubi kasutamises oli ka probleeme.
