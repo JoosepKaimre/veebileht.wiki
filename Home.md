@@ -9,3 +9,5 @@ Joosep: GITi käsud olid vahepeal ära ununenud ning seega kulus rohkem aega kui
 Joosep: Tegime teisipäeval koos veebilehte ja pidevalt pidi pullima ja pushima ning tekkisid väikesed jamad sellega, et mitu inimest muutsid sama faili korraga. 
 
 Marc: CSSi baasteadmised on puudu ning ei saanud tööle (tahtsin värvi muuta tekstil, ei saanud hakkama)
+
+Carolin: tegelesin seekord lihtsamate asjadega, nagu teksti välja mõtlemine ja piltide üles laadimine, ning nende puhul raskusi ei esinenud. Järgmine kord Javascriptiga alustades võivad raskused aga tekkida. 
