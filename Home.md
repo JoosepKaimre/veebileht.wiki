@@ -12,6 +12,8 @@ Marc: CSSi baasteadmised on puudu ning ei saanud tööle (tahtsin värvi muuta t
 
 Carolin: tegelesin seekord lihtsamate asjadega, nagu teksti välja mõtlemine ja piltide üles laadimine, ning nende puhul raskusi ei esinenud. Järgmine kord Javascriptiga alustades võivad raskused aga tekkida. 
 
-Joosep ja Carolin: Piltide saamisega veebilehele on raskused, et saada õige suurus ja kvaliteet.
+Joosep ja Carolin: Piltide saamisega veebilehele on raskused, et saada õige suurus ja kvaliteet ja et saada pildid õigesse kohta. 
 
-Joosep: Git lõpetas töötamise ja crashib # Sai korda lõpuks
+Joosep, Marc ja Carolin: Git lõpetas töötamise ja crashib. Väga tihti tuleb uuesti kõik alla laadida, et midagi üldse toimiks.
+
+Carolin: parandamine oli vahepeal keerulisem kui algse koodi tegemine.
