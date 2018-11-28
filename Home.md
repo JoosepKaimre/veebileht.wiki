@@ -17,3 +17,4 @@ Joosep ja Carolin: Piltide saamisega veebilehele on raskused, et saada õige suu
 Joosep, Marc ja Carolin: Git lõpetas töötamise ja crashib. Väga tihti tuleb uuesti kõik alla laadida, et midagi üldse toimiks.
 
 Carolin: parandamine oli vahepeal keerulisem kui algse koodi tegemine.
+Marc: Erinevate veebilehtede osade paigutuse muutmine on raskem kui arvasin, peab arvestama erinevate ekraanide suurustega jne. Mingil määral raskusi javascripti kasutamisega ja vahelehe implementeerimisega.
