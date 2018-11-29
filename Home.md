@@ -25,3 +25,4 @@ GIT lihtsalt crashib :))
 Marc: ühe pildi lisamine htmli oli kahtlane, kõik oleks pidand toimima aga ei toimind. Joosep kirjutas lihtsalt sama asi aga käsitsi uuesti ja siis toimis. üldiselt oli alguses vahelehe tegemisega see jama, et panin pathi lokaalselt, mitte relatiivselt.
 
 Mis me õppisime sellest? Html-i, CSS-i, JS-i, WINScp, Git ja Githubi kasutamist ning saime praktiseerida tiimitööd ja ajaplaneerimist.
+Tiimisisene tööjaotus: Üldiselt tegime palju koos ja aitasime kui kellelgil oli abi vaja, erilist tööjaotust polnud, jagasime jooksvalt ülesandeid, mis said ilusti ära lahendatud.
