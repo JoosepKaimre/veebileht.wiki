@@ -21,3 +21,5 @@ Carolin: parandamine oli vahepeal keerulisem kui algse koodi tegemine.
 Marc: Erinevate veebilehtede osade paigutuse muutmine on raskem kui arvasin, peab arvestama erinevate ekraanide suurustega jne. Mingil määral raskusi javascripti kasutamisega ja vahelehe implementeerimisega.
 
 GIT lihtsalt crashib :))
+
+Marc: ühe pildi lisamine htmli oli kahtlane, kõik oleks pidand toimima aga ei toimind. Joosep kirjutas lihtsalt sama asi aga käsitsi uuesti ja siis toimis. üldiselt oli alguses vahelehe tegemisega see jama, et panin pathi lokaalselt, mitte relatiivselt.
