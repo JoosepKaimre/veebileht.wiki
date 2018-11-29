@@ -19,3 +19,5 @@ Joosep, Marc ja Carolin: Git lõpetas töötamise ja crashib. Väga tihti tuleb 
 Carolin: parandamine oli vahepeal keerulisem kui algse koodi tegemine.
 
 Marc: Erinevate veebilehtede osade paigutuse muutmine on raskem kui arvasin, peab arvestama erinevate ekraanide suurustega jne. Mingil määral raskusi javascripti kasutamisega ja vahelehe implementeerimisega.
+
+GIT lihtsalt crashib :))
